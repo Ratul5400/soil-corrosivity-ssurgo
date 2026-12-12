@@ -1,0 +1,6 @@
+route_id,from_m,to_m,corsteel_dominant
+LINE-1,0.0,1275.0,Low
+LINE-1,1275.0,2975.0,High
+LINE-1,2975.0,3375.0,NOT_MAPPED
+LINE-1,3375.0,4075.0,NOT_RATED
+LINE-1,4075.0,5080.8,Low

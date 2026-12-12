@@ -1,0 +1,4 @@
+mukey,muname,rating_field,dominant,worst,pct_low,pct_moderate,pct_high,pct_rated,ph,ec_ds_m,drainage
+900001,Constructed unit A,corsteel,Low,High,70,20,10,100,6.82,0.29,Well drained
+900002,Constructed unit B,corsteel,High,High,0,45,55,100,7.64,4.00,Poorly drained
+900003,Constructed unit C (water),corsteel,NOT_RATED,NOT_RATED,0,0,0,0,,,
